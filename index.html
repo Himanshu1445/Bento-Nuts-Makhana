@@ -59,7 +59,7 @@ footer{background:#f0e8da;padding:35px 6%;display:flex;justify-content:space-bet
 <footer><div><div class="logo">bento<span>nuts.</span></div><p>Crunch Smart. Snack Happy.</p></div><div>Questions or bulk orders?<br><a href="mailto:Bentonuts01@gmail.com">Bentonuts01@gmail.com</a><p>© <span id="year"></span> Bento Nuts</p></div></footer>
 <aside class="cartpanel" id="cart"><div class="carttop"><h2>Your snack bag</h2><button class="close" onclick="toggleCart(false)">✕</button></div><div id="cartitems"><p class="sub">Your bag is waiting for some crunch.</p></div><div class="total"><span>Total</span><span id="total">₹0</span></div><button class="checkout" onclick="checkout()">Order on WhatsApp →</button><p class="note">This starter site sends your order request to WhatsApp. It does not collect online payment yet; payment gateway/UPI checkout needs merchant onboarding and configuration.</p></aside>
 <script>
-const WHATSAPP_NUMBER="91XXXXXXXXXX"; // Replace with your WhatsApp number: country code + number, digits only.
+const WHATSAPP_NUMBER="919896218564"; // Replace with your WhatsApp number: country code + number, digits only.
 let bag=[];
 function add(name,price){let item=bag.find(x=>x.name===name);if(item)item.qty++;else bag.push({name,price,qty:1});render();toggleCart(true)}
 function change(name,delta){let item=bag.find(x=>x.name===name);if(!item)return;item.qty+=delta;if(item.qty<=0)bag=bag.filter(x=>x.name!==name);render()}
