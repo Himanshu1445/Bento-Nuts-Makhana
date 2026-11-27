@@ -10,7 +10,7 @@ Open index.html in a browser.
 
 Before publishing:
 1. Open index.html in a text editor.
-2. Find WHATSAPP_NUMBER = "91XXXXXXXXXX".
+2. Find WHATSAPP_NUMBER = "919896218564".
 3. Replace it with your WhatsApp number (country code + number, digits only).
 4. Save the file.
 
